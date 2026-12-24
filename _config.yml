@@ -1,0 +1,39 @@
+title: KHU MSE201
+description: 경희대학교 신소재공학과 공학프로그래밍 입문
+theme: just-the-docs
+#remote_theme: just-the-docs/just-the-docs
+
+url: "https://khu-tmd2.github.io"
+baseurl: "/MSE201"
+
+search_enabled: true
+maths: true
+enable_copy_code_button: true
+
+callouts:
+  highlight:
+    color: yellow
+  important:
+    title: Important
+    color: blue
+  new:
+    title: New
+    color: green
+  note:
+    title: Note
+    color: purple
+  warning:
+    title: Warning
+    color: red
+  result: 
+    title: \>>>
+    color: blue
+  tip:
+    title: Tip!
+    color: red
+
+exclude:
+  - CLAUDE.md
+  - README.md
+  - LICENSE
+  - preview.sh
