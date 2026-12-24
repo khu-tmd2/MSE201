@@ -50,7 +50,7 @@ for t in temps:
     print(t)
 ```
 
-## 14회 또는 찾아보기: 문자열에서 글자 꺼내기
+## 14회: 문자열에서 글자 꺼내기
 
 ```python
 for c in "MSE":
